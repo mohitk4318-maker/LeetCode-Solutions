@@ -10,7 +10,7 @@ public:
 
         sort(s1.begin(),s1.end());
 
-        for(int i=0;i<m;i++){
+        for(int i=0;i<=m-n;i++){
             string substring=s2.substr(i,n);
             sort(substring.begin(),substring.end());
 
